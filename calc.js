@@ -7,7 +7,7 @@ function showSemesterFields() {
         let field = document.getElementById("sem" + i);
 
         if(i < currentSem) {
-            field.style.display = "block";
+            field.style.display = "flex";
         }
         else {
             field.style.display = "none";
@@ -58,7 +58,7 @@ function calculateRequiredSGPA() {
         "Target CGPA is not achievable. Required average SGPA: "
         + requiredAverage.toFixed(2);
 
-        result.style.color = "red";
+        result.style.color = "#240101";
     }
     else {
 
@@ -70,6 +70,6 @@ function calculateRequiredSGPA() {
         + " semester(s) to achieve a CGPA of "
         + targetCgpa + ".";
 
-        result.style.color = "green";
+        result.style.color = "#101ee6";
     }
 }
